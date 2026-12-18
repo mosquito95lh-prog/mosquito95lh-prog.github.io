@@ -61,6 +61,7 @@ a{color:var(--bi)}
 .dir span{font-size:13px;color:var(--nmut);margin-right:4px}
 .dir button{font:500 14px/1 var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--nline);background:transparent;color:#fff;cursor:pointer}
 .dir button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#0a111a}
+@media(max-width:600px){.top{padding:10px 16px}.nav{gap:2px 14px;font-size:14px}.dir{margin-left:0;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.dir span{grid-column:1/-1;margin:0}.dir button{min-height:44px;padding:4px 6px;font-size:13px;line-height:1.2;border-radius:12px}}
 </style>
 <header class="top">
   <a class="brand" href="#top"><b>H.</b>이훈</a>
@@ -148,6 +149,8 @@ td:first-child{font-weight:600;white-space:nowrap}
 .nowdo .tint{background:var(--tint)}
 .sec-cloud{position:relative}
 .sec-cloud>.cloud{position:absolute;right:0;top:4px;width:96px;height:58px;stroke:var(--ac);stroke-width:12;opacity:.6}
+.sec-cloud>.sec-h{padding-right:110px}
+@media(max-width:720px){.sec-cloud>.cloud{width:56px;height:34px;top:0}.sec-cloud>.sec-h{padding-right:0}}
 </style>
 <section class="band" id="work">
   <div class="wrap sec-cloud">
@@ -511,6 +514,7 @@ td:first-child{font-weight:600;white-space:nowrap}
 .contact .rows small{display:block;color:var(--nmut);font-size:14px}
 .foot{position:relative;margin-top:44px;padding-top:16px;border-top:1px solid var(--nline);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--nmut)}
 .foot b{color:#fff;margin-right:8px}
+@media(max-width:600px){.card{padding:24px 18px 18px}.p-grid .card,.now-grid .card{padding-top:26px}.case{padding:26px 18px}.case-hd{flex-direction:column;gap:8px}.case-hd .ico{margin-top:0}.learn{padding:18px}}
 </style>
 <section class="contact band" id="contact">
   <svg class="cloud c1" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>

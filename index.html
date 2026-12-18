@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>이훈 포트폴리오</title>
+<meta name="claude:search" content="Salesforce 프로젝트 PM 이훈의 개인 포트폴리오 사이트입니다. 일하는 방식, AI를 활용한 프로젝트 사례 4건, 진행 중인 일, 경력 연표와 연락처를 한 페이지에 담았습니다. 보는 관점(FDE형, Salesforce 전문가, 사내 AI 전환 리더)을 고르면 소개와 사례 순서가 바뀝니다. 짙은 남색 바탕에 하늘색 포인트, 둥근 카드와 구름 선 무늬를 쓴 이력서형 웹사이트입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1621);--card:light-dark(#f3f6f8,#172231);--tint:light-dark(#d6eaf7,#16304a);--ac:light-dark(#118acb,#3fb6e8);--bi:light-dark(#0a6496,#6cc8f0);--ink:light-dark(#1b2631,#f2f5f8);--mut:light-dark(#55616b,#a7b4c2);--line:light-dark(#d5dee5,#2a3a4e);--strong:light-dark(#1b2631,#dce4ec);--navy:light-dark(#0f2433,#0a111a);--nmut:light-dark(#a9bdcb,#a7b4c2);--nline:light-dark(#2b4152,#2a3a4e);--sky:light-dark(#7cc4ea,#3fb6e8);--sig:light-dark(#b15f12,#f2a65a);--sans:"IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--mono:"IBM Plex Mono","IBM Plex Sans KR",ui-monospace,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,h3,h4{margin:0;line-height:1.2;font-weight:700}
+p{margin:0}
+.lab{font:500 13px/1.3 var(--mono);color:var(--bi);letter-spacing:.04em;display:block}
+.lab::before{content:"";display:block;width:40px;height:4px;background:var(--ac);margin-bottom:10px}
+.sec-h{border-bottom:2px solid var(--strong);padding-bottom:14px;margin:10px 0 18px;font-size:clamp(28px,3.6vw,40px)}
+.lead{font-size:18px;font-weight:500;max-width:62ch}
+.card{position:relative;background:var(--card);border-radius:20px;padding:26px 24px 22px}
+.card::before{content:"";position:absolute;left:0;top:0;width:40px;height:40px;border-left:5px solid var(--ac);border-top:5px solid var(--ac);border-top-left-radius:20px;pointer-events:none}
+.ico{width:28px;height:28px;color:var(--ac);flex:none}
+.cloud{fill:none;stroke-linejoin:round;stroke-linecap:round}
+.mono{font-family:var(--mono)}
+.scroll{overflow-x:auto}
+a{color:var(--bi)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body data-dir="fde">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z M12 6v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M3 12c3-5 9-6 13-2l5-3v10l-5-3c-4 4-10 3-13-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="8" cy="11" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 14l-1.5 7 5-3 5 3-1.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 48 24"><path d="M2 8h28V2l16 10-16 10v-6H2z" fill="currentColor"/></symbol>
+  <symbol id="i-cloud" viewBox="0 -6 240 146"><path d="M 62 124 L 186 124 A 42 42 0 0 0 192 40.5 A 58 58 0 0 0 84 34 A 46 46 0 0 0 62 124 Z"/></symbol>
+</svg>
+
+<style>
+.top{position:relative;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid var(--nline);padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(min-width:900px){.top{position:sticky;top:0}}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:#fff;text-decoration:none;font-size:17px}
+.brand b{font:700 20px/1 var(--sans);width:38px;height:38px;border-radius:10px;border:2px solid var(--sky);display:grid;place-items:center;color:#fff}
+.nav{display:flex;flex-wrap:wrap;gap:2px 16px;font-size:15px}
+.nav a{color:var(--nmut);text-decoration:none;padding:8px 0}
+.nav a:hover{color:#fff}
+.dir{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dir span{font-size:13px;color:var(--nmut);margin-right:4px}
+.dir button{font:500 14px/1 var(--sans);min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--nline);background:transparent;color:#fff;cursor:pointer}
+.dir button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#0a111a}
+</style>
+<header class="top">
+  <a class="brand" href="#top"><b>H.</b>이훈</a>
+  <nav class="nav" aria-label="섹션">
+    <a href="#work">일하는 방식</a><a href="#cases">사례</a><a href="#now">진행 중</a><a href="#career">경력</a><a href="#contact">연락처</a>
+  </nav>
+  <div class="dir" role="group" aria-label="보는 관점">
+    <span>보는 관점</span>
+    <button type="button" id="d-fde" data-d="fde" aria-pressed="true">AI 현장 도입</button>
+    <button type="button" id="d-salesforce" data-d="salesforce" aria-pressed="false">Salesforce × AI</button>
+    <button type="button" id="d-ai-leader" data-d="ai-leader" aria-pressed="false">사내 AI 전환</button>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .c1,.hero .c2{position:absolute;stroke-width:9}
+.hero .c1{width:min(62vw,760px);right:-12vw;top:-90px;stroke:var(--ac);opacity:.22}
+.hero .c2{width:min(44vw,520px);left:-10vw;bottom:-110px;stroke:var(--sky);opacity:.18}
+.hero .lab{color:var(--sky)}.hero .lab::before{background:var(--sky)}
+.who{font-size:15px;color:var(--nmut);margin-top:4px}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin:20px 0 12px;letter-spacing:-.01em}
+.sub{font-size:clamp(18px,2vw,21px);color:var(--sky);font-weight:500}
+.intro{margin-top:22px;max-width:60ch;color:#e6edf3;font-size:17px}
+.intro p{display:none}
+body[data-dir=fde] .intro [data-for=fde],body[data-dir=salesforce] .intro [data-for=salesforce],body[data-dir=ai-leader] .intro [data-for=ai-leader]{display:block}
+.intro h2{font-size:15px;font-weight:600;color:var(--nmut);margin-bottom:6px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fig{position:relative;background:rgba(255,255,255,.06);border:1px solid var(--nline);border-radius:20px;padding:22px 20px 18px}
+.fig::before{content:"";position:absolute;left:-1px;top:-1px;width:36px;height:36px;border-left:5px solid var(--sky);border-top:5px solid var(--sky);border-top-left-radius:20px}
+.fig strong{display:block;font:600 clamp(34px,4.2vw,48px)/1 var(--mono);color:var(--sky)}
+.fig span{display:block;margin-top:10px;font-size:15px;color:#e6edf3}
+.fig small{display:block;font-size:13px;color:var(--nmut);margin-top:2px}
+.figs-note{grid-column:1/-1;font-size:13px;color:var(--nmut)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero band" id="top">
+  <svg class="cloud c1" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+  <svg class="cloud c2" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+  <div class="wrap">
+    <div>
+      <span class="lab">이훈 · 개발 9년 + PM 15년 · Salesforce · AI 전환</span>
+      <h1>PM이 바쁘지 않은 프로젝트를 만듭니다</h1>
+      <p class="sub">소스와 데이터를 직접 보고, AI로 위험을 먼저 읽는 PM</p>
+      <div class="intro">
+        <p data-for="fde">문제는 회의실이 아니라 현장에서 풀린다고 믿는 PM입니다. 소스와 데이터를 직접 보고, 담당자가 아닌 실무자와도 직접 이야기하며, AI로 요건 정리·테스트·보고를 바꿔 왔습니다. 고객 곁에서 AI가 실제 업무에 자리 잡을 때까지 함께 설계하고 정착시키는 FDE(Forward Deployed Engineer, 고객 현장에 들어가 AI를 실제 업무에 붙이는 역할)를 지향합니다.</p>
+        <p data-for="salesforce">글로벌 전자 기업의 Salesforce 대형 프로젝트 5건을 이끈 PM입니다. Sales Cloud, B2B Commerce, Experience Cloud, Data Cloud(Data 360)를 다루며 영업·파트너·커뮤니티 시스템을 구축하고 여러 나라로 넓혔습니다. 지금은 Salesforce 프로젝트의 수행 방식 자체를 AI와 사람이 나눠 일하는 구조로 바꾸고 있습니다.</p>
+        <p data-for="ai-leader">누가 시키지 않았지만 조직의 AI 수행 방식을 스스로 설계했습니다. 개발자 도움 없이 AI로 개발을 직접 실습하고, 그 경험으로 프로젝트 전 과정에서 AI와 사람의 역할을 나누는 방법론(HELM)을 만들어 부문 전체에 발표했습니다. 현장 사례 45건은 다른 PM이 쓸 수 있는 교재로 정리하고 있습니다.</p>
+      </div>
+      <p class="who">위험은 발견보다 예측이 중요하다고 봅니다. 예측이 잘 되면 PM이 바쁘지 않습니다.</p>
+    </div>
+    <div class="figs">
+      <div class="fig"><strong>98.4%</strong><span>요구사항 완료</span><small>62건 중 61건 · 커뮤니티 고도화</small></div>
+      <div class="fig"><strong>0건</strong><span>오픈 후 운영 결함·VoC</span><small>커뮤니티 고도화 · 2026.11 오픈</small></div>
+      <div class="fig"><strong>3개</strong><span>지역 총괄로 확산</span><small>유럽·중동·호주 · 파트너 포털</small></div>
+      <div class="fig"><strong>61명</strong><span>대상 방법론 발표</span><small>부문 전체 인력 · HELM</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.p-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin-top:22px}
+.p-grid .card{padding-top:30px}
+.p-grid h3{font-size:18px;margin-bottom:8px}
+.p-grid .n{font:600 14px var(--mono);color:var(--ac);display:block;margin-bottom:6px}
+.p-grid p{color:var(--mut);font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);margin-top:44px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.h-sm{font-size:22px;font-weight:600;margin-bottom:6px}
+.note{color:var(--mut);font-size:15px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%}
+th{background:var(--tint);text-align:left;font-weight:600;padding:11px 14px;border-bottom:2px solid var(--strong)}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;font-weight:600}
+.flow span{background:var(--tint);border-radius:999px;padding:8px 16px;font-size:15px}
+.flow svg{width:34px;height:17px;color:var(--ac)}
+.scenes{display:grid;gap:12px}
+.scenes .card h4{font-size:17px;margin-bottom:6px}
+.scenes .card p{font-size:15px;color:var(--mut)}
+.nowdo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:40px}
+@media(max-width:720px){.nowdo{grid-template-columns:minmax(0,1fr)}}
+.nowdo .card h4{font-size:17px;margin-bottom:8px}
+.nowdo .tint{background:var(--tint)}
+.sec-cloud{position:relative}
+.sec-cloud>.cloud{position:absolute;right:0;top:4px;width:96px;height:58px;stroke:var(--ac);stroke-width:12;opacity:.6}
+</style>
+<section class="band" id="work">
+  <div class="wrap sec-cloud">
+    <svg class="cloud" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+    <span class="lab">01 / 일하는 방식</span>
+    <h2 class="sec-h">원칙과 숫자로 정한 판단 기준</h2>
+    <p class="lead">보는 건 PM이, 하는 건 개발자가 합니다. 판단은 빠르게, 지시는 명확하게, 결정은 기록으로 닫습니다.</p>
+
+    <div class="p-grid">
+      <div class="card"><span class="n">원칙 1</span><h3>보는 건 PM, 하는 건 개발자</h3><p>소스 읽기와 데이터 조회는 PM이 하고, 수정·배포는 무엇을 언제까지 어떻게 할지 적어 개발자에게 맡깁니다.</p></div>
+      <div class="card"><span class="n">원칙 2</span><h3>판단은 빠르게, 지시는 명확하게</h3><p>AI로 자료를 여러 각도로 본 뒤 결정합니다.</p></div>
+      <div class="card"><span class="n">원칙 3</span><h3>AI가 준비하고, 사람이 결정한다</h3><p>초안·분류·1차 테스트는 AI가, 확정과 운영 환경 변경은 사람이 합니다.</p></div>
+      <div class="card"><span class="n">원칙 4</span><h3>표시하고 남긴다</h3><p>미정·가정·제외·합의를 메일과 회의록으로 남기고, 회신 기한을 건 확정 메일로 결정을 닫습니다.</p></div>
+      <div class="card"><span class="n">원칙 5</span><h3>이슈는 안에서 먼저 풀고, 안 되면 근거를 갖춰 올린다</h3><p>개발자와 상의 → 고객 협상 → 본사 보고 순서입니다.</p></div>
+      <div class="card"><span class="n">원칙 6</span><h3>고객의 불안은 PM의 책임, 정량 지표로 말한다</h3><p>안정화 대장의 오류 접수·처리 추이로 철수 시점을 합의합니다.</p></div>
+      <div class="card"><span class="n">원칙 7</span><h3>사람 관리는 PM의 몫</h3><p>착수·종료 때 면담하고, 평소 표정을 살핍니다.</p></div>
+      <div class="card"><span class="n">원칙 8</span><h3>줄 때 받는다</h3><p>해 줄 때는 조건과 기록을 함께 남깁니다.</p></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <h3 class="h-sm">판단 기준</h3>
+        <p class="note">상황마다 PM이 판단하되, 기본값은 숫자로 정해 둡니다.</p>
+        <table>
+          <thead><tr><th>상황</th><th>기준</th></tr></thead>
+          <tbody>
+            <tr><td>공수 초과</td><td>계약 공수 대비 <b class="mono">10%</b>를 넘으면 회사 보고(당일 보고, 3일 안에 보고서 한 장)</td></tr>
+            <tr><td>회신 지연</td><td>회신 기한 <b class="mono">3일</b>, <b class="mono">2주</b> 동안 답이 없으면 이슈로 올림</td></tr>
+            <tr><td>자잘한 추가 요청</td><td>쌓인 요청이 <b class="mono">5 MD</b>(한 사람이 하루에 하는 일의 양)를 넘으면 이슈</td></tr>
+            <tr><td>진척 정체</td><td>진척률이 <b class="mono">2주</b>째 그대로면 PM이 개입</td></tr>
+            <tr><td>철수 판단</td><td>신규 오류가 <b class="mono">1주</b>(빠듯하면 3일) 동안 <b class="mono">0건</b></td></tr>
+          </tbody>
+        </table>
+        <div class="flow" aria-label="이슈를 올리는 순서">
+          <span>개발자와 상의</span><svg viewBox="0 0 48 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+          <span>고객 협상</span><svg viewBox="0 0 48 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+          <span>본사 보고</span>
+        </div>
+      </div>
+      <div>
+        <h3 class="h-sm">실제 장면</h3>
+        <p class="note">원칙을 현장에서 쓴 모습입니다.</p>
+        <div class="scenes">
+          <div class="card"><h4>원칙으로 공수 협상</h4><p>고객이 공수를 깎아 달라고 하면 "저희는 맡은 일을 잘 끝내는 사람이지 이익을 남기는 사람이 아닙니다. 금액은 영업대표와 상의해 주시고, 그래도 어려우면 우선순위가 낮은 요건을 빼시길 권합니다"라고 말합니다. 대부분 설득됩니다.</p></div>
+          <div class="card"><h4>요건별로 공수 매기기</h4><p>통으로 견적하지 않고 요건마다 공수를 매겨 고객이 예산 안에서 고르게 합니다. 남은 요건은 추가 사업으로 이어집니다.</p></div>
+          <div class="card"><h4>UAT 없이도 확정</h4><p>해외 법인 실무자와 연락이 닿지 않자, 시스템 담당자와 함께 테스트한 결과로 최종 결과서를 냈습니다. "정한 시간까지 회신이 없으면 확정"이라고 알리고 확정했고, 오픈 뒤 요청도 안정화 기간 안에서 합의했습니다.</p></div>
+          <div class="card"><h4>흔들리는 프로젝트 정상화</h4><p>고객 클레임으로 흔들리던 외주 턴키 프로젝트에 교체 PM으로 들어가, 범위를 다시 세우고 인력을 바꿔 일정 지연을 풀었습니다. 끝난 뒤 추가 고도화 계약으로 이어졌습니다.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="nowdo">
+      <div class="card"><h4>지금 하는 것</h4><p>소스와 데이터를 직접 보고 개발자와 정확히 소통합니다. 담당자가 아닌 실무자와도 직접 이야기해 설계 정확도를 높입니다. AI로 테스트를 만들고 PM이 검증합니다.</p></div>
+      <div class="card tint"><h4>해 보려는 것</h4><p>현장에서 배운 것을 방법론과 표준(템플릿, 체크리스트)으로 되돌립니다. 요구사항마다 완료 기준과 확인 방법을 분석·설계 단계부터 붙입니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#cases{background:var(--card)}
+#cases .wrap{counter-reset:c}
+.case{counter-increment:c;position:relative;background:var(--bg);border-radius:20px;padding:clamp(24px,3.5vw,44px);margin-top:22px}
+.case::before{content:"";position:absolute;left:0;top:0;width:48px;height:48px;border-left:6px solid var(--ac);border-top:6px solid var(--ac);border-top-left-radius:20px}
+.case-hd{display:flex;gap:16px;align-items:flex-start}
+.case-hd .ico{width:36px;height:36px;margin-top:4px}
+.case .num{font:500 13px var(--mono);color:var(--bi)}
+.case .num::before{content:"사례 " counter(c,decimal-leading-zero) " · "}
+.case h3{font-size:clamp(22px,2.8vw,30px);margin:6px 0 10px}
+.case .one{font-size:17px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:13px;border:1.5px solid var(--bi);color:var(--bi);border-radius:999px;padding:4px 12px}
+.case-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);margin-top:28px}
+@media(max-width:820px){.case-body{grid-template-columns:minmax(0,1fr)}}
+.case h4{font-size:15px;font-weight:600;color:var(--bi);margin:22px 0 8px}
+.case-body>div>h4:first-child{margin-top:0}
+.case ul{margin:0;padding-left:1.1em}
+.case li{margin-bottom:7px}
+.case li::marker{color:var(--ac)}
+.case li b{font-weight:600}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:28px}
+.res div{background:var(--card);border-radius:12px;padding:16px 18px;border-top:4px solid var(--ac)}
+.res strong{display:flex;align-items:center;gap:8px;font:600 clamp(28px,3vw,36px)/1.05 var(--mono);color:var(--ac)}
+.res strong svg{width:26px;height:13px}
+.res span{display:block;font-size:14px;color:var(--mut);margin-top:8px}
+.res-more{margin-top:14px;color:var(--mut);font-size:15px}
+.learn{background:var(--tint);border-radius:20px;padding:20px 22px;margin-top:22px}
+.learn h4{margin-top:0}
+.learn ul{margin-bottom:0}
+.open-note{margin-top:16px;font-size:14px;color:var(--mut);border-left:4px solid var(--ac);padding-left:12px}
+</style>
+<section class="band" id="cases">
+  <div class="wrap sec-cloud">
+    <svg class="cloud" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+    <span class="lab">02 / 사례</span>
+    <h2 class="sec-h">문제 → 내 역할 → 한 일 → 결과 → 배운 것</h2>
+    <p class="lead" id="cases-lead">사례 4건을 같은 틀로 정리했습니다. 위쪽의 '보는 관점'을 바꾸면 사례 순서가 바뀝니다.</p>
+    <div id="case-list">
+
+      <article class="case" id="c-community">
+        <div class="case-hd"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
+          <div><span class="num">개발자 커뮤니티 고도화</span>
+            <h3>PM 업무에 AI를 처음 들여 결함 0건으로 오픈</h3>
+            <p class="one">범위가 늘어 공수가 모자란 프로젝트를, AI로 분석·정리 속도를 높이고 기준을 다시 세워 추가 공수 없이 오픈했습니다.</p>
+            <div class="chips"><span>글로벌 전자 기업</span><span>Salesforce Experience Cloud</span><span>PM · 4명 팀</span><span>2026.08 ~ 2026.11</span></div>
+          </div></div>
+        <div class="case-body">
+          <div>
+            <h4>문제</h4>
+            <ul>
+              <li>글로벌 전자 기업의 개발자 커뮤니티 고도화 프로젝트였습니다. 모더레이션(게시물 관리·제재) 체계 재설계, 프로필 공개 범위, SEO(검색 노출), 알림, 관리자 대시보드가 범위였습니다.</li>
+              <li>진행 중 범위가 늘면서 공수가 모자랐습니다.</li>
+              <li>모더레이션 조치가 3종, 처리 규칙이 119개로 복잡했습니다.</li>
+            </ul>
+            <h4>내 역할</h4>
+            <p>PM. 범위·일정 협상, 요구사항 정의, 데이터 전환, 운영 인수인계까지 맡았습니다. 4명 팀을 이끌었습니다.</p>
+          </div>
+          <div>
+            <h4>한 일 (AI를 어떻게 썼나)</h4>
+            <ul>
+              <li><b>Claude(생성형 AI)를 PM 업무에 처음 도입</b>했습니다. 공수 부족분 분석, 처리 기준 정리, 산출물 17종 정리를 AI로 빠르게 끝냈습니다.</li>
+              <li><b>반복 업무는 예약 작업으로 자동화</b>했습니다. 주간 보고와 SEO 점검이 정해진 때에 자동으로 만들어졌습니다.</li>
+              <li><b>"운영에서 실제로 다르게 처리되는가"를 기준으로 걸렀습니다.</b> 모더레이션 조치를 3종에서 1종으로, 처리 규칙을 119개에서 54개로 줄였습니다.</li>
+              <li><b>범위 조정과 일정 재설계</b>로 공수 부족분을 줄이고, 고객과 수치를 놓고 합의했습니다.</li>
+              <li>기존 게시물 약 2.8만 건을 데이터 전환하고, 운영팀 인수인계 체계를 만들었습니다.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="res">
+          <div><strong>98.4%</strong><span>요구사항 62건 중 61건 완료, 2026.11 운영 오픈</span></div>
+          <div><strong>0건</strong><span>오픈 후 운영 결함·VoC(고객 불만)</span></div>
+          <div><strong>66%↓</strong><span>공수 부족분 감소, 추가 공수 없이 오픈</span></div>
+          <div><strong>119<svg viewBox="0 0 48 24" aria-hidden="true"><use href="#i-arrow"/></svg>54</strong><span>모더레이션 처리 규칙 수</span></div>
+        </div>
+        <p class="res-more">AI로 PM 업무 속도를 높여, 같은 기간 고객 프로젝트·AI 개발 실습·AI 수행 방법론 개발 3가지를 동시에 진행하고 중간중간 영업 지원도 했습니다.</p>
+        <div class="learn"><h4>배운 것</h4><ul>
+          <li>AI는 일을 무작정 늘리는 도구가 아니었습니다. 생각을 놓치지 않게 붙잡고 빠르게 정리해 주는 도구였고, 덕분에 프로젝트 하나를 하면서 다른 일 두 가지를 함께 할 수 있었습니다.</li>
+          <li>회고를 "교훈"이 아니라 "규칙 + 적용 시점 + 근거"로 정리하니 다음 프로젝트 체크리스트가 되었습니다. 이 규칙은 AI 수행 방법론에 반영했습니다.</li>
+        </ul></div>
+      </article>
+
+      <article class="case" id="c-helm">
+        <div class="case-hd"><svg class="ico" aria-hidden="true"><use href="#i-compass"/></svg>
+          <div><span class="num">HELM(PM용 AI 수행 방법론)</span>
+            <h3>누가 시키지 않은 일을 시작하다</h3>
+            <p class="one">개발자 도움 없이 AI로 개발을 직접 해 본 뒤, 프로젝트 전 과정에서 AI와 사람의 역할을 나누는 방법론 HELM을 스스로 만들어 부문에 알렸습니다.</p>
+            <div class="chips"><span>DKBMC 재직 중 개발(자발적 추진)</span><span>기획·설계·개발 단독</span><span>Claude Code로 직접 구현</span><span>2026.08 ~ 진행 중</span></div>
+          </div></div>
+        <div class="case-body">
+          <div>
+            <h4>문제</h4>
+            <ul>
+              <li>회사가 AI 에이전트 기반 개발 교재를 내놓았지만, 실제 프로젝트에서 AI와 사람이 어디까지 나눠 맡을지는 정해져 있지 않았습니다.</li>
+              <li>고객 데이터를 AI가 다뤄도 되는지, 운영 환경을 누가 바꾸는지 같은 안전장치도 없었습니다.</li>
+            </ul>
+            <h4>만든 이유</h4>
+            <ul>
+              <li>직접 확인하려고 고객 프로젝트 PM 업무와 병행해 교재 전 과정을 개발자 도움 없이 AI와 함께 실습했습니다(2026.08~11).</li>
+              <li>해 보니 "AI와 사람의 업무 분담 기준"이 없으면 현장에서 쓸 수 없다는 점이 분명해졌습니다. 방법론은 직접 해 봐야 기준이 보였습니다.</li>
+              <li>회사가 시킨 일이 아니라, 이 기준이 필요하다고 판단해 스스로 시작했습니다.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>철학</h4>
+            <ul>
+              <li><b>AI가 준비하고, 사람이 결정한다.</b> 초안과 정리는 AI가 하고, 확정은 사람이 합니다.</li>
+              <li><b>도구보다 "누가 결정하느냐"가 먼저다.</b> 그래야 고객이 안심하고 AI를 쓸 수 있습니다.</li>
+              <li><b>위험한 결정은 사람에게 남긴다.</b> 고객 데이터와 운영 환경에 관한 결정은 AI에게 맡기지 않습니다.</li>
+              <li><b>표준 절차 위에 얹는다.</b> Salesforce가 권장하는 변경·배포 절차와 연결해, 새 방식을 따로 배우지 않아도 되게 합니다.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="res">
+          <div><strong>4개월</strong><span>v0.3 완성</span></div>
+          <div><strong>61명</strong><span>부문 전체 인력 대상 발표(2026.12)</span></div>
+          <div><strong>0건</strong><span>같은 기간 담당 고객 프로젝트 오픈 후 결함(커뮤니티 사례)</span></div>
+        </div>
+        <p class="res-more">부문 61명 전원이 들어온 Teams 채널을 질문·오류·개선 아이디어 창구로 열어 운영하고 있습니다. 신규 프로젝트 파일럿으로 효과를 검증해 1.0을 완성할 예정입니다.</p>
+        <p class="open-note">이 사례는 문제·만든 이유·철학·결과만 공개합니다. 설계 내용, 소스, 프롬프트, 규칙 문장, 템플릿은 싣지 않으며, 화면은 요청하시면 따로 보여 드립니다.</p>
+      </article>
+
+      <article class="case" id="c-portal">
+        <div class="case-hd"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg>
+          <div><span class="num">글로벌 B2B 파트너 포털</span>
+            <h3>흩어진 데이터를 한 포털로 모아 대륙을 넘어 확산</h3>
+            <p class="one">여러 시스템에 흩어진 파트너 데이터를 하나로 모은 포털을 만들고, 한 지역 시범에서 여러 대륙으로 넓혔습니다.</p>
+            <div class="chips"><span>글로벌 전자 기업</span><span>Salesforce B2B Commerce · Data Cloud · Tableau</span><span>총괄 PM · 12명</span><span>2025.01 ~ 2026.07</span></div>
+          </div></div>
+        <div class="case-body">
+          <div>
+            <h4>문제</h4>
+            <ul>
+              <li>해외 법인 산하 파트너가 로열티를 포함한 혜택과 영업 성과를 한곳에서 볼 수 없었습니다.</li>
+              <li>교육·제품·ERP 등 데이터가 여러 기존 시스템에 흩어져 있었습니다.</li>
+              <li>나라·법인마다 언어, 통화, 보안 정책이 달랐습니다.</li>
+              <li>법인마다 원하는 기능도 달랐습니다. 모든 법인의 요구를 처음부터 하나로 맞추려 하면 시작조차 할 수 없었습니다.</li>
+            </ul>
+            <h4>내 역할</h4>
+            <p>총괄 PM. 12명 다기능 조직을 이끌었습니다(Salesforce 개발 8, UI/UX·퍼블리싱 2, Tableau 1, BA 1).</p>
+          </div>
+          <div>
+            <h4>한 일 (AI를 어떻게 썼나)</h4>
+            <ul>
+              <li><b>한 법인에서 먼저 시작</b>: 모든 법인의 요구를 한꺼번에 맞추는 대신, 유럽 법인의 요구로 먼저 열었습니다.</li>
+              <li><b>데이터 통합 지원과 기능 개발</b>: 교육·제품·ERP 등 여러 기존 시스템의 데이터 통합을 돕고, 통합된 데이터를 바탕으로 포털 기능 로직을 개발했습니다.</li>
+              <li><b>나라별 차이를 자동으로 처리</b>: 접속 지역에 따라 언어와 통화를 자동으로 맞추고, 나라·법인별 보안 정책에 따라 권한을 나눴습니다.</li>
+              <li><b>지역 총괄 단위로 확산</b>: 유럽을 마친 뒤 중동까지 마쳤고, 호주에도 적용했습니다.</li>
+              <li><b>협업 체계</b>: JIRA·Confluence로 로드맵, 진척 대시보드, 산출물 관리를 한곳에 모았습니다.</li>
+              <li><b>AI 활용</b>: 이 프로젝트 때는 AI를 쓰지 않았습니다. 다음 글로벌 확산에서는 쓸 계획입니다(배운 것 참고).</li>
+            </ul>
+          </div>
+        </div>
+        <div class="res">
+          <div><strong>3개</strong><span>지역 총괄에 적용(유럽 완료 후 중동 완료, 호주 적용)</span></div>
+          <div><strong>12명</strong><span>다기능 조직 리딩</span></div>
+        </div>
+        <p class="res-more">일정·예산을 모두 지켰고, 후속 추가 계약이 진행 중입니다.</p>
+        <div class="learn"><h4>배운 것</h4><ul>
+          <li>모든 법인의 요구를 받아 설계를 맞추는 것은 다시 해도 불가능에 가깝습니다. 유럽 요구로 시작했지만, 뒤에 들어온 법인들은 모두 다른 기능을 원했습니다.</li>
+          <li>그래서 다시 한다면 가장 규모가 큰 법인부터 시작하고, 최대한 범용으로 설득하고, 안 되면 모듈화·옵션화로 풀겠습니다.</li>
+          <li>이 공통화·모듈화·옵션화 작업에 AI가 큰 도움이 될 수 있다고 봅니다. 다음 글로벌 확산에서 해 보려는 방법입니다.</li>
+        </ul></div>
+      </article>
+
+      <article class="case" id="c-textbook">
+        <div class="case-hd"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg>
+          <div><span class="num">PM 실무 교재</span>
+            <h3>현장 경험을 다른 PM이 쓸 수 있는 표준으로</h3>
+            <p class="one">24년간 겪은 프로젝트 이슈를 사례 45건으로 모으고, 원칙·판단 기준·실제 장면을 담은 PM 교재로 만들고 있습니다.</p>
+            <div class="chips"><span>사내</span><span>기획·집필 단독</span><span>2026 ~ 진행 중</span></div>
+          </div></div>
+        <div class="case-body">
+          <div>
+            <h4>문제</h4>
+            <ul>
+              <li>PM의 판단 기준과 대응 방법이 사람마다 머릿속에만 있었습니다.</li>
+              <li>"교훈"으로 남긴 회고는 다음 프로젝트에서 다시 꺼내 쓰기 어려웠습니다.</li>
+            </ul>
+            <h4>내 역할</h4>
+            <p>기획과 집필을 혼자 맡았습니다.</p>
+          </div>
+          <div>
+            <h4>한 일 (AI를 어떻게 썼나)</h4>
+            <ul>
+              <li>프로젝트 단계별 이슈 사례 45건을 정리했습니다.</li>
+              <li>사례에서 원칙 8개와 판단 기준 숫자(공수 초과 10%, 회신 2주, 진척 정체 2주 등)를 뽑았습니다.</li>
+              <li>원칙마다 실제 장면을 붙여, 읽는 PM이 "언제, 어떻게" 쓰는지 알 수 있게 했습니다.</li>
+              <li><b>AI 활용</b>: 경험과 사례를 Claude로 정리·분류하고 슬라이드로 구성했습니다. 내용과 판단은 직접 정했습니다.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="res">
+          <div><strong>45건</strong><span>프로젝트 단계별 이슈 사례</span></div>
+          <div><strong>8개</strong><span>원칙과 판단 기준 숫자</span></div>
+        </div>
+        <p class="res-more">교재 자료를 완성했고(2026.12), 교육 전 의견을 모으고 있습니다.</p>
+        <div class="learn"><h4>배운 것</h4><ul>
+          <li>경험은 "교훈"이 아니라 "규칙 + 적용 시점 + 근거"로 적어야 다른 사람이 씁니다.</li>
+        </ul></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.now-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:22px}
+.now-grid .card{padding-top:30px}
+.now-grid .ico{margin-bottom:12px}
+.now-grid h3{font-size:18px;margin-bottom:6px}
+.tag{display:inline-block;font-size:13px;border-radius:999px;padding:3px 12px;border:1.5px solid var(--bi);color:var(--bi);margin-bottom:10px}
+.now-grid p{font-size:15px;color:var(--mut)}
+</style>
+<section class="band" id="now">
+  <div class="wrap sec-cloud">
+    <svg class="cloud" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+    <span class="lab">03 / 진행 중</span>
+    <h2 class="sec-h">결과가 나오면 사례로 올릴 일</h2>
+    <div class="now-grid">
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg><span class="tag">진행 중</span><h3>HELM 파일럿</h3><p>신규 프로젝트 파일럿을 준비하고 있습니다. 결과(전후 비교 숫자)가 나오면 HELM 사례에 더합니다.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="#i-fish"/></svg><span class="tag">진행 중</span><h3>낚시 포인트·조과 관리 앱</h3><p>개인 앱 개발입니다. 제안서·기획서를 쓰고 1단계 범위를 정리하고 있습니다. 1단계 앱과 사용자 반응 숫자가 나오면 사례로 올립니다.</p></div>
+      <div class="card"><svg class="ico" aria-hidden="true"><use href="#i-badge"/></svg><span class="tag">진행 중</span><h3>Salesforce Certified Data 360 Consultant</h3><p>취득을 준비하고 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#career{background:var(--card)}
+.tl{margin-top:26px}
+.tl-phase,.tl-bar{display:flex;gap:3px}
+.tl-phase div{font-size:14px;font-weight:600;padding-bottom:6px;border-bottom:3px solid var(--ac)}
+.tl-phase div+div{border-color:var(--bi)}
+.tl-bar{margin-top:8px}
+.tl-bar div{background:var(--bg);border-radius:8px;padding:10px 10px;font-size:13px;line-height:1.35;overflow:hidden}
+.tl-bar b{display:block;font-size:14px}
+.tl-bar span{font-family:var(--mono);color:var(--mut);font-size:12px}
+.tl-bar .now{background:var(--tint)}
+@media(max-width:700px){.tl-bar{flex-direction:column}.tl-bar div{width:100%!important}.tl-phase{display:none}}
+.c-table{margin-top:26px;background:var(--bg);border-radius:20px;padding:6px 8px}
+.c-table td:first-child{font-family:var(--mono);font-weight:500;font-size:14px}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:18px}
+@media(max-width:820px){.facts{grid-template-columns:minmax(0,1fr)}}
+.facts .card{background:var(--bg)}
+.facts h3{font-size:17px;margin-bottom:10px}
+.facts ul{margin:0;padding-left:1.1em}
+.facts li{margin-bottom:6px;font-size:15px}
+.facts li::marker{color:var(--ac)}
+</style>
+<section class="band" id="career">
+  <div class="wrap sec-cloud">
+    <svg class="cloud" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+    <span class="lab">04 / 경력</span>
+    <h2 class="sec-h">개발 9년 + PM 15년</h2>
+    <p class="lead">제조·의료 현장 개발에서 그룹웨어·ERP PM을 거쳐 Salesforce와 AI 전환으로 왔습니다.</p>
+    <div class="tl" aria-hidden="true">
+      <div class="tl-phase"><div style="width:37.4%">현장 개발 9년</div><div style="width:62.6%">PM 15년</div></div>
+      <div class="tl-bar">
+        <div style="width:13.3%"><b>한솔에스앤씨</b><span>2002–2005</span></div>
+        <div style="width:15.3%"><b>태성로직스</b><span>2005–2009</span></div>
+        <div style="width:8.8%"><b>온아이티</b><span>2009–2011</span></div>
+        <div style="width:45%"><b>더존비즈온</b><span>2011–2022</span></div>
+        <div class="now" style="width:17.6%"><b>DKBMC</b><span>2022–현재</span></div>
+      </div>
+    </div>
+    <div class="c-table scroll">
+      <table class="stack">
+        <thead><tr><th>기간</th><th>회사 · 역할</th><th>주요 일</th></tr></thead>
+        <tbody>
+          <tr><td>2022.09 ~ 현재</td><td>DKBMC · Professional Service 사업부 개발4팀 PM</td><td>글로벌 전자 기업 Salesforce 대형 프로젝트 5건 PM·PL(개발자 커뮤니티 고도화, 글로벌 B2B 파트너 포털, 글로벌 영업 CRM Phase 2·3 등). 2026년부터 HELM 자발적 개발·부문 발표</td></tr>
+          <tr><td>2011.09 ~ 2022.09</td><td>더존비즈온 · 수석연구원/팀장</td><td>그룹웨어·ERP 구축 PM, 개발팀장, 신제품 백엔드 총괄 기획, 기술영업. 동아미디어그룹 18개 계열사 그룹웨어(총괄 PM), 부민병원 그룹웨어·ERP(개발 PM), 한성자동차 3사 그룹웨어(교체 PM, 추가 고도화 계약 수주)</td></tr>
+          <tr><td>2009.07 ~ 2011.09</td><td>온아이티시스템 · 과장</td><td>건강검진·작업환경 패키지 개발, 포스코 건강검진 시스템, 서울시립서북병원 통합의료정보시스템(건강검진 PL)</td></tr>
+          <tr><td>2005.10 ~ 2009.06</td><td>태성로직스 · 과장</td><td>현대제철 포항 압연·제강 공정제어, 삼성테크윈 폐수처리, 인천지하철 관제 등 MES·POP·PLC 개발과 PM·PL</td></tr>
+          <tr><td>2002.06 ~ 2005.09</td><td>한솔에스앤씨 · 대리</td><td>LG화학 청주·오창·중국 난징 전지공장 공정제어(MES·POP·품질분석), SK 저유소 SM</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="facts">
+      <div class="card"><h3>자격증</h3><ul>
+        <li>Salesforce Certified Slack Administrator <span class="mono">(2026.01)</span></li>
+        <li>Agentblazer Innovator '26 · Trailhead Ranger <span class="mono">(2026.01)</span></li>
+        <li>Salesforce Certified Platform Administrator <span class="mono">(2022.10)</span></li>
+        <li>SCJP <span class="mono">(2001.03)</span></li>
+        <li>Salesforce Certified Data 360 Consultant 준비 중</li>
+      </ul></div>
+      <div class="card"><h3>기술</h3><ul>
+        <li><b>AI</b> — Claude Code, Claude 업무 자동화, AI 에이전트 기반 개발</li>
+        <li><b>Salesforce</b> — Sales Cloud, B2B Commerce, Experience Cloud, Data Cloud(Data 360), Lifecycle Center(DevOps Center)</li>
+        <li><b>데이터·협업</b> — Tableau, SQL, JIRA, Confluence, Slack</li>
+        <li><b>현장 개발</b> — Java, VB·VB.NET, PowerBuilder, Oracle·MS-SQL·MySQL, PLC·HMI</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{position:relative;overflow:hidden;background:var(--navy);color:#fff}
+.contact .c1{position:absolute;width:min(56vw,620px);right:-8vw;bottom:-120px;stroke:var(--ac);opacity:.22;stroke-width:9}
+.contact .lab{color:var(--sky)}.contact .lab::before{background:var(--sky)}
+.contact h2{font-size:clamp(28px,3.6vw,40px);margin:12px 0 18px}
+.contact .rows{display:grid;gap:10px;position:relative;font-size:17px}
+.contact .rows a{color:var(--sky);font-weight:600}
+.contact .rows small{display:block;color:var(--nmut);font-size:14px}
+.foot{position:relative;margin-top:44px;padding-top:16px;border-top:1px solid var(--nline);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--nmut)}
+.foot b{color:#fff;margin-right:8px}
+</style>
+<section class="contact band" id="contact">
+  <svg class="cloud c1" viewBox="0 -6 240 146" aria-hidden="true"><use href="#i-cloud"/></svg>
+  <div class="wrap">
+    <span class="lab">05 / 연락처</span>
+    <h2>함께 이야기 나눌 일이 있다면</h2>
+    <div class="rows">
+      <p>이메일 <a href="mailto:mosquito95@naver.com">mosquito95@naver.com</a></p>
+      <p>GitHub <a href="https://github.com/mosquito95lh-prog">github.com/mosquito95lh-prog</a></p>
+      <p><small>HELM 화면 자료는 요청하시면 따로 보여 드립니다.</small></p>
+    </div>
+    <div class="foot"><span><b>H.</b>이훈 포트폴리오</span><span class="mono">업데이트 2026.12</span></div>
+  </div>
+</section>
+
+<script>
+{
+  const orders = {
+    'fde': ['c-community','c-helm','c-portal','c-textbook'],
+    'salesforce': ['c-portal','c-community','c-helm','c-textbook'],
+    'ai-leader': ['c-helm','c-textbook','c-community','c-portal']
+  };
+  const list = document.getElementById('case-list');
+  const btns = [...document.querySelectorAll('.dir button')];
+  function setDir(d, push) {
+    if (!orders[d]) d = 'fde';
+    document.body.dataset.dir = d;
+    list.append(...orders[d].map(id => document.getElementById(id)));
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.d === d)));
+    if (push) { try { history.replaceState(null, '', '#' + d); } catch (e) { location.hash = d; } }
+  }
+  const fromHash = () => { const h = location.hash.slice(1); if (orders[h]) setDir(h, false); };
+  btns.forEach(b => b.addEventListener('click', () => setDir(b.dataset.d, true)));
+  addEventListener('hashchange', fromHash);
+  setDir(orders[location.hash.slice(1)] ? location.hash.slice(1) : 'fde', false);
+}
+</script>
+</body>
+</html>
